@@ -53,7 +53,7 @@ async def ciclo_de_vida(_app: FastAPI):
     yield
 
 
-app = FastAPI(title="Electricista — API de visitas técnicas", version=APP_VERSION)
+app = FastAPI(title="Electricista — API de visitas técnicas", version=APP_VERSION, lifespan=ciclo_de_vida)
 
 
 class LibroNuevo(BaseModel):

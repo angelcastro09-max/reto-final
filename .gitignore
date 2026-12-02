@@ -1,0 +1,5 @@
+partida/
+informe-*.md
+!informe-electricista.md
+.env
+!.env.example

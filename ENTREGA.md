@@ -17,6 +17,16 @@ Entrega del reto final de trimestre del bootcamp de Implantación del Software.
 
 - [`informe-electricista.md`](informe-electricista.md) — informe sellado que se entrega al instructor.
 
+## Adaptación de la interfaz al dominio
+
+La app ya no muestra “Biblioteca” ni “Agregar libro”. La pantalla principal ahora es
+**Electricista — Agenda de visitas técnicas** y permite consultar y agregar visitas con cliente,
+dirección, fecha, servicio, técnico, presupuesto y materiales.
+
+El código fuente de esa adaptación está en [`app-electricista/`](app-electricista/README.md).
+La app conserva la versión `1.0.0`, los endpoints `/api/health` y `/api/version`, y la tabla
+`visitas_tecnicas`, para que el informe sellado y las verificaciones del reto sigan siendo válidos.
+
 ## Contenido de `entrega/`
 
 Artefactos sanitizados de la solución, sin secretos:
